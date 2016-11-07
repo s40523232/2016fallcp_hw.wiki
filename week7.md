@@ -20,13 +20,13 @@ registered = []
 
 for line in group:
 
-#去除每一行最後的空白成員
+去除每一行最後的空白成員
 
 sline = line.split(",")
 
 #print(sline )
 
-#再將各組切成個別成員
+再將各組切成個別成員
 
 for m in sline:
 
