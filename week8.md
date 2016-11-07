@@ -20,3 +20,5 @@
 
 9.for m in registered: if m not in result_g: print(m) 找出沒加入組別的學生
 
+虎尾的空氣品質不好,建議多走路,騎腳踏車,少騎機車.騎車記得戴安全帽!
+
