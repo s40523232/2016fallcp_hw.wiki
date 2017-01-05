@@ -1,6 +1,6 @@
 學猜數字遊戲
 
-[pre class="brush: python"]
+<pre class="brush: python">
 [!-- 以下實際利用  Brython 畫圖 --]
 [script type="text/python3"]
 from browser import alert
