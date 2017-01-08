@@ -1,5 +1,6 @@
 如何使用for迴圈?
 
+<pre class="brush: python">
 #用for迴圈畫出所有的"lineWidth = 7"
 
 for i in range(3):
@@ -35,3 +36,4 @@ for l in range(5):
                 ctx.strokeStyle = "blue"
                 ctx.stroke()
                 ctx.closePath()
+</pre>
